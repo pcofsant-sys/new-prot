@@ -1,0 +1,4 @@
+date,ledger,group,type,amount,status,party
+2026-11-02,Online sales,Revenue,revenue,5200000,actual,
+2026-11-03,Product purchases,COGS,cogs,2850000,actual,
+2026-11-09,Customer invoice,Receivables,receivable,240000,overdue,Retailer A
